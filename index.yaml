@@ -1,3 +1,4 @@
 namespace: Bandieraaaa
 modules:
 - https://github.com/Bandieraaaa/TestModule.git
+- https://github.com/Bandieraaaa/BevyBridge.git
